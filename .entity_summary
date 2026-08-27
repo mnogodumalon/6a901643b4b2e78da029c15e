@@ -1,0 +1,1 @@
+- Testergebnis (testergebnis): titel[string/text], beschreibung[string/textarea], datum[date/date], status[lookup/select], ergebnis[string/textarea], anmerkungen[string/textarea]
